@@ -1,0 +1,13 @@
+# datasets
+*.csv
+
+# models
+*.pkl
+
+# python
+__pycache__/
+*.pyc
+
+# env
+venv/
+.ipynb_checkpoints/
